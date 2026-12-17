@@ -1,10 +1,15 @@
-/server/build/
-/client/target/
-**/*.rs.bk
+build/
+cmake-build-*/
+compile_commands.json
+.cache/
 
-# Editors and OS
-.DS_Store
-Thumbs.db
-*.user
-.idea/
-.vscode/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
